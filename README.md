@@ -19,6 +19,8 @@ Baruch College (CUNY) alumnus based in New York, NY.
 - **Direct Application:** [Apply on Bold.org](https://bold.org/scholarships/jason-amada-second-chance-scholarship/)
 - **Video Announcement:** [Watch on YouTube](https://www.youtube.com/@Jason_Amada)
 - **Donor Profile:** [Bold.org Donor Page](https://bold.org/donor/jason-amada/)
+- **Reddit Profile:** [u/Jason_Amada_ on Reddit](https://www.reddit.com/user/Jason_Amada_/)
+
 
 
 <!--
