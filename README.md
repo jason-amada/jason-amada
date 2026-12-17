@@ -1,4 +1,25 @@
-## Hi there 👋
+# Jason Amada
+
+Founder of the **Jason Amada Second Chance Scholarship**, an annual $500 academic award established to support low-income high school seniors and undergraduate college students who have overcome adversity and demonstrated resilience in their pursuit of higher education.
+
+Baruch College (CUNY) alumnus based in New York, NY.
+
+---
+
+### 🎓 Scholarship Overview
+- **Annual Award:** $500
+- **Application Deadline:** June 30, 2027
+- **Winner Announcement:** July 31, 2027
+- **Eligibility:** Low-income high school seniors and undergraduate college students with a 2.5+ cumulative GPA (or 3.0+ in their most recent academic term).
+
+---
+
+### 🔗 Official Links & Resources
+- **Official Website:** [jasonamadascholarship.com](https://jasonamadascholarship.com)
+- **Direct Application:** [Apply on Bold.org](https://bold.org/scholarships/jason-amada-second-chance-scholarship/)
+- **Video Announcement:** [Watch on YouTube](https://www.youtube.com/@Jason_Amada)
+- **Donor Profile:** [Bold.org Donor Page](https://bold.org/donor/jason-amada/)
+
 
 <!--
 **jason-amada/jason-amada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
